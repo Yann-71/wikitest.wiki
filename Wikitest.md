@@ -6,7 +6,7 @@ Welcome to my Project. In this repository i am Learning to use the Git Wiki and 
 
 ### Mein Beispielcode aus dem Gist
 Hier ist der HTML-Code, den ich für die Migros-Seite erstellt habe:
-
+![alt](https://upload.wikimedia.org/wikipedia/commons/3/37/Migros-Markt_im_Zentrum_von_Weinfelden.jpg)
 ```html
 <!DOCTYPE html>
 <body style="text-align:center; font-family:sans-serif; margin-top:50px;">
